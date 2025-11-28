@@ -1,0 +1,210 @@
+D:\Download from C\SE104-QLVMB-5-master\SE104-QLVMB-5-master\Service\bin\Debug\net8.0-windows7.0\Service.exe
+D:\Download from C\SE104-QLVMB-5-master\SE104-QLVMB-5-master\Service\bin\Debug\net8.0-windows7.0\Service.dll.config
+D:\Download from C\SE104-QLVMB-5-master\SE104-QLVMB-5-master\Service\bin\Debug\net8.0-windows7.0\Service.deps.json
+D:\Download from C\SE104-QLVMB-5-master\SE104-QLVMB-5-master\Service\bin\Debug\net8.0-windows7.0\Service.runtimeconfig.json
+D:\Download from C\SE104-QLVMB-5-master\SE104-QLVMB-5-master\Service\bin\Debug\net8.0-windows7.0\Service.dll
+D:\Download from C\SE104-QLVMB-5-master\SE104-QLVMB-5-master\Service\bin\Debug\net8.0-windows7.0\Service.pdb
+D:\Download from C\SE104-QLVMB-5-master\SE104-QLVMB-5-master\Service\bin\Debug\net8.0-windows7.0\Bunifu.Licensing.dll
+D:\Download from C\SE104-QLVMB-5-master\SE104-QLVMB-5-master\Service\bin\Debug\net8.0-windows7.0\Bunifu.UI.WinForms.dll
+D:\Download from C\SE104-QLVMB-5-master\SE104-QLVMB-5-master\Service\bin\Debug\net8.0-windows7.0\Newtonsoft.Json.dll
+D:\Download from C\SE104-QLVMB-5-master\SE104-QLVMB-5-master\Service\bin\Debug\net8.0-windows7.0\RestSharp.dll
+D:\Download from C\SE104-QLVMB-5-master\SE104-QLVMB-5-master\Service\bin\Debug\net8.0-windows7.0\System.Data.SqlClient.dll
+D:\Download from C\SE104-QLVMB-5-master\SE104-QLVMB-5-master\Service\bin\Debug\net8.0-windows7.0\System.Management.dll
+D:\Download from C\SE104-QLVMB-5-master\SE104-QLVMB-5-master\Service\bin\Debug\net8.0-windows7.0\runtimes\win-arm64\native\sni.dll
+D:\Download from C\SE104-QLVMB-5-master\SE104-QLVMB-5-master\Service\bin\Debug\net8.0-windows7.0\runtimes\win-x64\native\sni.dll
+D:\Download from C\SE104-QLVMB-5-master\SE104-QLVMB-5-master\Service\bin\Debug\net8.0-windows7.0\runtimes\win-x86\native\sni.dll
+D:\Download from C\SE104-QLVMB-5-master\SE104-QLVMB-5-master\Service\bin\Debug\net8.0-windows7.0\runtimes\unix\lib\net8.0\System.Data.SqlClient.dll
+D:\Download from C\SE104-QLVMB-5-master\SE104-QLVMB-5-master\Service\bin\Debug\net8.0-windows7.0\runtimes\win\lib\net8.0\System.Data.SqlClient.dll
+D:\Download from C\SE104-QLVMB-5-master\SE104-QLVMB-5-master\Service\bin\Debug\net8.0-windows7.0\runtimes\win\lib\net8.0\System.Management.dll
+D:\Download from C\SE104-QLVMB-5-master\SE104-QLVMB-5-master\Service\bin\Debug\net8.0-windows7.0\DataAccess.dll
+D:\Download from C\SE104-QLVMB-5-master\SE104-QLVMB-5-master\Service\bin\Debug\net8.0-windows7.0\DataAccess.pdb
+D:\Download from C\SE104-QLVMB-5-master\SE104-QLVMB-5-master\Service\obj\Debug\net8.0-windows7.0\Service.csproj.AssemblyReference.cache
+D:\Download from C\SE104-QLVMB-5-master\SE104-QLVMB-5-master\Service\obj\Debug\net8.0-windows7.0\Interop.Microsoft.Office.Core.dll
+D:\Download from C\SE104-QLVMB-5-master\SE104-QLVMB-5-master\Service\obj\Debug\net8.0-windows7.0\Interop.Microsoft.Office.Interop.Excel.dll
+D:\Download from C\SE104-QLVMB-5-master\SE104-QLVMB-5-master\Service\obj\Debug\net8.0-windows7.0\Service.csproj.ResolveComReference.cache
+D:\Download from C\SE104-QLVMB-5-master\SE104-QLVMB-5-master\Service\obj\Debug\net8.0-windows7.0\Service.AddUserForm.resources
+D:\Download from C\SE104-QLVMB-5-master\SE104-QLVMB-5-master\Service\obj\Debug\net8.0-windows7.0\Service.AdminForm.resources
+D:\Download from C\SE104-QLVMB-5-master\SE104-QLVMB-5-master\Service\obj\Debug\net8.0-windows7.0\Service.Bill.resources
+D:\Download from C\SE104-QLVMB-5-master\SE104-QLVMB-5-master\Service\obj\Debug\net8.0-windows7.0\Service.DatVeForm.resources
+D:\Download from C\SE104-QLVMB-5-master\SE104-QLVMB-5-master\Service\obj\Debug\net8.0-windows7.0\Service.LichChuyenBayForm.resources
+D:\Download from C\SE104-QLVMB-5-master\SE104-QLVMB-5-master\Service\obj\Debug\net8.0-windows7.0\Service.LoginForm.resources
+D:\Download from C\SE104-QLVMB-5-master\SE104-QLVMB-5-master\Service\obj\Debug\net8.0-windows7.0\Service.Properties.Resources.resources
+D:\Download from C\SE104-QLVMB-5-master\SE104-QLVMB-5-master\Service\obj\Debug\net8.0-windows7.0\Service.RegisterForm.resources
+D:\Download from C\SE104-QLVMB-5-master\SE104-QLVMB-5-master\Service\obj\Debug\net8.0-windows7.0\Service.ReportForm.resources
+D:\Download from C\SE104-QLVMB-5-master\SE104-QLVMB-5-master\Service\obj\Debug\net8.0-windows7.0\Service.StaffForm.resources
+D:\Download from C\SE104-QLVMB-5-master\SE104-QLVMB-5-master\Service\obj\Debug\net8.0-windows7.0\Service.ThayDoiQuyDinhForm.resources
+D:\Download from C\SE104-QLVMB-5-master\SE104-QLVMB-5-master\Service\obj\Debug\net8.0-windows7.0\Service.TraCuuChuyenBay.resources
+D:\Download from C\SE104-QLVMB-5-master\SE104-QLVMB-5-master\Service\obj\Debug\net8.0-windows7.0\Service.TraCuuVeMayBayForm.resources
+D:\Download from C\SE104-QLVMB-5-master\SE104-QLVMB-5-master\Service\obj\Debug\net8.0-windows7.0\Service.UserForm.resources
+D:\Download from C\SE104-QLVMB-5-master\SE104-QLVMB-5-master\Service\obj\Debug\net8.0-windows7.0\Service.UserInfoForm.resources
+D:\Download from C\SE104-QLVMB-5-master\SE104-QLVMB-5-master\Service\obj\Debug\net8.0-windows7.0\Service.csproj.GenerateResource.cache
+D:\Download from C\SE104-QLVMB-5-master\SE104-QLVMB-5-master\Service\obj\Debug\net8.0-windows7.0\Service.GeneratedMSBuildEditorConfig.editorconfig
+D:\Download from C\SE104-QLVMB-5-master\SE104-QLVMB-5-master\Service\obj\Debug\net8.0-windows7.0\Service.AssemblyInfoInputs.cache
+D:\Download from C\SE104-QLVMB-5-master\SE104-QLVMB-5-master\Service\obj\Debug\net8.0-windows7.0\Service.AssemblyInfo.cs
+D:\Download from C\SE104-QLVMB-5-master\SE104-QLVMB-5-master\Service\obj\Debug\net8.0-windows7.0\Service.csproj.CoreCompileInputs.cache
+D:\Download from C\SE104-QLVMB-5-master\SE104-QLVMB-5-master\Service\obj\Debug\net8.0-windows7.0\Service.csproj.Up2Date
+D:\Download from C\SE104-QLVMB-5-master\SE104-QLVMB-5-master\Service\obj\Debug\net8.0-windows7.0\Service.dll
+D:\Download from C\SE104-QLVMB-5-master\SE104-QLVMB-5-master\Service\obj\Debug\net8.0-windows7.0\refint\Service.dll
+D:\Download from C\SE104-QLVMB-5-master\SE104-QLVMB-5-master\Service\obj\Debug\net8.0-windows7.0\Service.pdb
+D:\Download from C\SE104-QLVMB-5-master\SE104-QLVMB-5-master\Service\obj\Debug\net8.0-windows7.0\Service.genruntimeconfig.cache
+D:\Download from C\SE104-QLVMB-5-master\SE104-QLVMB-5-master\Service\obj\Debug\net8.0-windows7.0\ref\Service.dll
+D:\Download from C\SE104-QLVMB-5-master\SE104-QLVMB-5-master\Service\obj\Debug\net8.0-windows7.0\Service.StaffInfoForm.resources
+D:\Download from C\SE104-QLVMB-5-master\SE104-QLVMB-5-master\Service\obj\Debug\net8.0-windows7.0\Service.XuLyDatVeForm.resources
+D:\HK V\CNPM\SE104-QLVMB-5-master\Service\bin\Debug\net8.0-windows7.0\Service.exe
+D:\HK V\CNPM\SE104-QLVMB-5-master\Service\bin\Debug\net8.0-windows7.0\Service.dll.config
+D:\HK V\CNPM\SE104-QLVMB-5-master\Service\bin\Debug\net8.0-windows7.0\Service.deps.json
+D:\HK V\CNPM\SE104-QLVMB-5-master\Service\bin\Debug\net8.0-windows7.0\Service.runtimeconfig.json
+D:\HK V\CNPM\SE104-QLVMB-5-master\Service\bin\Debug\net8.0-windows7.0\Service.dll
+D:\HK V\CNPM\SE104-QLVMB-5-master\Service\bin\Debug\net8.0-windows7.0\Service.pdb
+D:\HK V\CNPM\SE104-QLVMB-5-master\Service\bin\Debug\net8.0-windows7.0\Bunifu.Licensing.dll
+D:\HK V\CNPM\SE104-QLVMB-5-master\Service\bin\Debug\net8.0-windows7.0\Bunifu.UI.WinForms.dll
+D:\HK V\CNPM\SE104-QLVMB-5-master\Service\bin\Debug\net8.0-windows7.0\Newtonsoft.Json.dll
+D:\HK V\CNPM\SE104-QLVMB-5-master\Service\bin\Debug\net8.0-windows7.0\RestSharp.dll
+D:\HK V\CNPM\SE104-QLVMB-5-master\Service\bin\Debug\net8.0-windows7.0\System.Data.SqlClient.dll
+D:\HK V\CNPM\SE104-QLVMB-5-master\Service\bin\Debug\net8.0-windows7.0\System.Management.dll
+D:\HK V\CNPM\SE104-QLVMB-5-master\Service\bin\Debug\net8.0-windows7.0\runtimes\win-arm64\native\sni.dll
+D:\HK V\CNPM\SE104-QLVMB-5-master\Service\bin\Debug\net8.0-windows7.0\runtimes\win-x64\native\sni.dll
+D:\HK V\CNPM\SE104-QLVMB-5-master\Service\bin\Debug\net8.0-windows7.0\runtimes\win-x86\native\sni.dll
+D:\HK V\CNPM\SE104-QLVMB-5-master\Service\bin\Debug\net8.0-windows7.0\runtimes\unix\lib\net8.0\System.Data.SqlClient.dll
+D:\HK V\CNPM\SE104-QLVMB-5-master\Service\bin\Debug\net8.0-windows7.0\runtimes\win\lib\net8.0\System.Data.SqlClient.dll
+D:\HK V\CNPM\SE104-QLVMB-5-master\Service\bin\Debug\net8.0-windows7.0\runtimes\win\lib\net8.0\System.Management.dll
+D:\HK V\CNPM\SE104-QLVMB-5-master\Service\bin\Debug\net8.0-windows7.0\DataAccess.dll
+D:\HK V\CNPM\SE104-QLVMB-5-master\Service\bin\Debug\net8.0-windows7.0\DataAccess.pdb
+D:\HK V\CNPM\SE104-QLVMB-5-master\Service\obj\Debug\net8.0-windows7.0\Service.csproj.AssemblyReference.cache
+D:\HK V\CNPM\SE104-QLVMB-5-master\Service\obj\Debug\net8.0-windows7.0\Interop.Microsoft.Office.Core.dll
+D:\HK V\CNPM\SE104-QLVMB-5-master\Service\obj\Debug\net8.0-windows7.0\Interop.Microsoft.Office.Interop.Excel.dll
+D:\HK V\CNPM\SE104-QLVMB-5-master\Service\obj\Debug\net8.0-windows7.0\Service.csproj.ResolveComReference.cache
+D:\HK V\CNPM\SE104-QLVMB-5-master\Service\obj\Debug\net8.0-windows7.0\Service.AddUserForm.resources
+D:\HK V\CNPM\SE104-QLVMB-5-master\Service\obj\Debug\net8.0-windows7.0\Service.AdminForm.resources
+D:\HK V\CNPM\SE104-QLVMB-5-master\Service\obj\Debug\net8.0-windows7.0\Service.Bill.resources
+D:\HK V\CNPM\SE104-QLVMB-5-master\Service\obj\Debug\net8.0-windows7.0\Service.DatVeForm.resources
+D:\HK V\CNPM\SE104-QLVMB-5-master\Service\obj\Debug\net8.0-windows7.0\Service.LichChuyenBayForm.resources
+D:\HK V\CNPM\SE104-QLVMB-5-master\Service\obj\Debug\net8.0-windows7.0\Service.LoginForm.resources
+D:\HK V\CNPM\SE104-QLVMB-5-master\Service\obj\Debug\net8.0-windows7.0\Service.Properties.Resources.resources
+D:\HK V\CNPM\SE104-QLVMB-5-master\Service\obj\Debug\net8.0-windows7.0\Service.RegisterForm.resources
+D:\HK V\CNPM\SE104-QLVMB-5-master\Service\obj\Debug\net8.0-windows7.0\Service.ReportForm.resources
+D:\HK V\CNPM\SE104-QLVMB-5-master\Service\obj\Debug\net8.0-windows7.0\Service.StaffForm.resources
+D:\HK V\CNPM\SE104-QLVMB-5-master\Service\obj\Debug\net8.0-windows7.0\Service.StaffInfoForm.resources
+D:\HK V\CNPM\SE104-QLVMB-5-master\Service\obj\Debug\net8.0-windows7.0\Service.ThayDoiQuyDinhForm.resources
+D:\HK V\CNPM\SE104-QLVMB-5-master\Service\obj\Debug\net8.0-windows7.0\Service.TraCuuChuyenBay.resources
+D:\HK V\CNPM\SE104-QLVMB-5-master\Service\obj\Debug\net8.0-windows7.0\Service.TraCuuVeMayBayForm.resources
+D:\HK V\CNPM\SE104-QLVMB-5-master\Service\obj\Debug\net8.0-windows7.0\Service.UserForm.resources
+D:\HK V\CNPM\SE104-QLVMB-5-master\Service\obj\Debug\net8.0-windows7.0\Service.UserInfoForm.resources
+D:\HK V\CNPM\SE104-QLVMB-5-master\Service\obj\Debug\net8.0-windows7.0\Service.XuLyDatVeForm.resources
+D:\HK V\CNPM\SE104-QLVMB-5-master\Service\obj\Debug\net8.0-windows7.0\Service.csproj.GenerateResource.cache
+D:\HK V\CNPM\SE104-QLVMB-5-master\Service\obj\Debug\net8.0-windows7.0\Service.GeneratedMSBuildEditorConfig.editorconfig
+D:\HK V\CNPM\SE104-QLVMB-5-master\Service\obj\Debug\net8.0-windows7.0\Service.AssemblyInfoInputs.cache
+D:\HK V\CNPM\SE104-QLVMB-5-master\Service\obj\Debug\net8.0-windows7.0\Service.AssemblyInfo.cs
+D:\HK V\CNPM\SE104-QLVMB-5-master\Service\obj\Debug\net8.0-windows7.0\Service.csproj.CoreCompileInputs.cache
+D:\HK V\CNPM\SE104-QLVMB-5-master\Service\obj\Debug\net8.0-windows7.0\Service.csproj.Up2Date
+D:\HK V\CNPM\SE104-QLVMB-5-master\Service\obj\Debug\net8.0-windows7.0\Service.dll
+D:\HK V\CNPM\SE104-QLVMB-5-master\Service\obj\Debug\net8.0-windows7.0\refint\Service.dll
+D:\HK V\CNPM\SE104-QLVMB-5-master\Service\obj\Debug\net8.0-windows7.0\Service.pdb
+D:\HK V\CNPM\SE104-QLVMB-5-master\Service\obj\Debug\net8.0-windows7.0\Service.genruntimeconfig.cache
+D:\HK V\CNPM\SE104-QLVMB-5-master\Service\obj\Debug\net8.0-windows7.0\ref\Service.dll
+D:\Code\QLBVMB\Service\bin\Debug\net8.0-windows7.0\Service.exe
+D:\Code\QLBVMB\Service\bin\Debug\net8.0-windows7.0\Service.dll.config
+D:\Code\QLBVMB\Service\bin\Debug\net8.0-windows7.0\Service.deps.json
+D:\Code\QLBVMB\Service\bin\Debug\net8.0-windows7.0\Service.runtimeconfig.json
+D:\Code\QLBVMB\Service\bin\Debug\net8.0-windows7.0\Service.dll
+D:\Code\QLBVMB\Service\bin\Debug\net8.0-windows7.0\Service.pdb
+D:\Code\QLBVMB\Service\bin\Debug\net8.0-windows7.0\Bunifu.Licensing.dll
+D:\Code\QLBVMB\Service\bin\Debug\net8.0-windows7.0\Bunifu.UI.WinForms.dll
+D:\Code\QLBVMB\Service\bin\Debug\net8.0-windows7.0\Newtonsoft.Json.dll
+D:\Code\QLBVMB\Service\bin\Debug\net8.0-windows7.0\RestSharp.dll
+D:\Code\QLBVMB\Service\bin\Debug\net8.0-windows7.0\System.Data.SqlClient.dll
+D:\Code\QLBVMB\Service\bin\Debug\net8.0-windows7.0\System.Management.dll
+D:\Code\QLBVMB\Service\bin\Debug\net8.0-windows7.0\runtimes\win-arm64\native\sni.dll
+D:\Code\QLBVMB\Service\bin\Debug\net8.0-windows7.0\runtimes\win-x64\native\sni.dll
+D:\Code\QLBVMB\Service\bin\Debug\net8.0-windows7.0\runtimes\win-x86\native\sni.dll
+D:\Code\QLBVMB\Service\bin\Debug\net8.0-windows7.0\runtimes\unix\lib\net8.0\System.Data.SqlClient.dll
+D:\Code\QLBVMB\Service\bin\Debug\net8.0-windows7.0\runtimes\win\lib\net8.0\System.Data.SqlClient.dll
+D:\Code\QLBVMB\Service\bin\Debug\net8.0-windows7.0\runtimes\win\lib\net8.0\System.Management.dll
+D:\Code\QLBVMB\Service\bin\Debug\net8.0-windows7.0\DataAccess.dll
+D:\Code\QLBVMB\Service\bin\Debug\net8.0-windows7.0\DataAccess.pdb
+D:\Code\QLBVMB\Service\obj\Debug\net8.0-windows7.0\Service.csproj.AssemblyReference.cache
+D:\Code\QLBVMB\Service\obj\Debug\net8.0-windows7.0\Interop.Microsoft.Office.Core.dll
+D:\Code\QLBVMB\Service\obj\Debug\net8.0-windows7.0\Interop.Microsoft.Office.Interop.Excel.dll
+D:\Code\QLBVMB\Service\obj\Debug\net8.0-windows7.0\Service.csproj.ResolveComReference.cache
+D:\Code\QLBVMB\Service\obj\Debug\net8.0-windows7.0\Service.AddUserForm.resources
+D:\Code\QLBVMB\Service\obj\Debug\net8.0-windows7.0\Service.AdminForm.resources
+D:\Code\QLBVMB\Service\obj\Debug\net8.0-windows7.0\Service.Bill.resources
+D:\Code\QLBVMB\Service\obj\Debug\net8.0-windows7.0\Service.DatVeForm.resources
+D:\Code\QLBVMB\Service\obj\Debug\net8.0-windows7.0\Service.LichChuyenBayForm.resources
+D:\Code\QLBVMB\Service\obj\Debug\net8.0-windows7.0\Service.LoginForm.resources
+D:\Code\QLBVMB\Service\obj\Debug\net8.0-windows7.0\Service.Properties.Resources.resources
+D:\Code\QLBVMB\Service\obj\Debug\net8.0-windows7.0\Service.RegisterForm.resources
+D:\Code\QLBVMB\Service\obj\Debug\net8.0-windows7.0\Service.ReportForm.resources
+D:\Code\QLBVMB\Service\obj\Debug\net8.0-windows7.0\Service.StaffForm.resources
+D:\Code\QLBVMB\Service\obj\Debug\net8.0-windows7.0\Service.StaffInfoForm.resources
+D:\Code\QLBVMB\Service\obj\Debug\net8.0-windows7.0\Service.ThayDoiQuyDinhForm.resources
+D:\Code\QLBVMB\Service\obj\Debug\net8.0-windows7.0\Service.TraCuuChuyenBay.resources
+D:\Code\QLBVMB\Service\obj\Debug\net8.0-windows7.0\Service.TraCuuVeMayBayForm.resources
+D:\Code\QLBVMB\Service\obj\Debug\net8.0-windows7.0\Service.UserForm.resources
+D:\Code\QLBVMB\Service\obj\Debug\net8.0-windows7.0\Service.UserInfoForm.resources
+D:\Code\QLBVMB\Service\obj\Debug\net8.0-windows7.0\Service.XuLyDatVeForm.resources
+D:\Code\QLBVMB\Service\obj\Debug\net8.0-windows7.0\Service.csproj.GenerateResource.cache
+D:\Code\QLBVMB\Service\obj\Debug\net8.0-windows7.0\Service.GeneratedMSBuildEditorConfig.editorconfig
+D:\Code\QLBVMB\Service\obj\Debug\net8.0-windows7.0\Service.AssemblyInfoInputs.cache
+D:\Code\QLBVMB\Service\obj\Debug\net8.0-windows7.0\Service.AssemblyInfo.cs
+D:\Code\QLBVMB\Service\obj\Debug\net8.0-windows7.0\Service.csproj.CoreCompileInputs.cache
+D:\Code\QLBVMB\Service\obj\Debug\net8.0-windows7.0\Service.csproj.Up2Date
+D:\Code\QLBVMB\Service\obj\Debug\net8.0-windows7.0\Service.dll
+D:\Code\QLBVMB\Service\obj\Debug\net8.0-windows7.0\refint\Service.dll
+D:\Code\QLBVMB\Service\obj\Debug\net8.0-windows7.0\Service.pdb
+D:\Code\QLBVMB\Service\obj\Debug\net8.0-windows7.0\Service.genruntimeconfig.cache
+D:\Code\QLBVMB\Service\obj\Debug\net8.0-windows7.0\ref\Service.dll
+D:\Code\QLBVMB\Service\obj\Debug\net8.0-windows7.0\Service.KH_DanhSachChuyenBay.resources
+D:\Code\Nhom9QLBVMB\Service\bin\Debug\net8.0-windows7.0\Service.exe
+D:\Code\Nhom9QLBVMB\Service\bin\Debug\net8.0-windows7.0\Service.dll.config
+D:\Code\Nhom9QLBVMB\Service\bin\Debug\net8.0-windows7.0\Service.deps.json
+D:\Code\Nhom9QLBVMB\Service\bin\Debug\net8.0-windows7.0\Service.runtimeconfig.json
+D:\Code\Nhom9QLBVMB\Service\bin\Debug\net8.0-windows7.0\Service.dll
+D:\Code\Nhom9QLBVMB\Service\bin\Debug\net8.0-windows7.0\Service.pdb
+D:\Code\Nhom9QLBVMB\Service\bin\Debug\net8.0-windows7.0\Bunifu.Licensing.dll
+D:\Code\Nhom9QLBVMB\Service\bin\Debug\net8.0-windows7.0\Bunifu.UI.WinForms.dll
+D:\Code\Nhom9QLBVMB\Service\bin\Debug\net8.0-windows7.0\Newtonsoft.Json.dll
+D:\Code\Nhom9QLBVMB\Service\bin\Debug\net8.0-windows7.0\RestSharp.dll
+D:\Code\Nhom9QLBVMB\Service\bin\Debug\net8.0-windows7.0\System.Data.SqlClient.dll
+D:\Code\Nhom9QLBVMB\Service\bin\Debug\net8.0-windows7.0\System.Management.dll
+D:\Code\Nhom9QLBVMB\Service\bin\Debug\net8.0-windows7.0\runtimes\win-arm64\native\sni.dll
+D:\Code\Nhom9QLBVMB\Service\bin\Debug\net8.0-windows7.0\runtimes\win-x64\native\sni.dll
+D:\Code\Nhom9QLBVMB\Service\bin\Debug\net8.0-windows7.0\runtimes\win-x86\native\sni.dll
+D:\Code\Nhom9QLBVMB\Service\bin\Debug\net8.0-windows7.0\runtimes\unix\lib\net8.0\System.Data.SqlClient.dll
+D:\Code\Nhom9QLBVMB\Service\bin\Debug\net8.0-windows7.0\runtimes\win\lib\net8.0\System.Data.SqlClient.dll
+D:\Code\Nhom9QLBVMB\Service\bin\Debug\net8.0-windows7.0\runtimes\win\lib\net8.0\System.Management.dll
+D:\Code\Nhom9QLBVMB\Service\bin\Debug\net8.0-windows7.0\DataAccess.dll
+D:\Code\Nhom9QLBVMB\Service\bin\Debug\net8.0-windows7.0\DataAccess.pdb
+D:\Code\Nhom9QLBVMB\Service\obj\Debug\net8.0-windows7.0\Service.csproj.AssemblyReference.cache
+D:\Code\Nhom9QLBVMB\Service\obj\Debug\net8.0-windows7.0\Interop.Microsoft.Office.Core.dll
+D:\Code\Nhom9QLBVMB\Service\obj\Debug\net8.0-windows7.0\Interop.Microsoft.Office.Interop.Excel.dll
+D:\Code\Nhom9QLBVMB\Service\obj\Debug\net8.0-windows7.0\Service.csproj.ResolveComReference.cache
+D:\Code\Nhom9QLBVMB\Service\obj\Debug\net8.0-windows7.0\Service.AddUserForm.resources
+D:\Code\Nhom9QLBVMB\Service\obj\Debug\net8.0-windows7.0\Service.AdminForm.resources
+D:\Code\Nhom9QLBVMB\Service\obj\Debug\net8.0-windows7.0\Service.Bill.resources
+D:\Code\Nhom9QLBVMB\Service\obj\Debug\net8.0-windows7.0\Service.DatVeForm.resources
+D:\Code\Nhom9QLBVMB\Service\obj\Debug\net8.0-windows7.0\Service.KH_DanhSachChuyenBay.resources
+D:\Code\Nhom9QLBVMB\Service\obj\Debug\net8.0-windows7.0\Service.LichChuyenBayForm.resources
+D:\Code\Nhom9QLBVMB\Service\obj\Debug\net8.0-windows7.0\Service.LoginForm.resources
+D:\Code\Nhom9QLBVMB\Service\obj\Debug\net8.0-windows7.0\Service.Properties.Resources.resources
+D:\Code\Nhom9QLBVMB\Service\obj\Debug\net8.0-windows7.0\Service.RegisterForm.resources
+D:\Code\Nhom9QLBVMB\Service\obj\Debug\net8.0-windows7.0\Service.ReportForm.resources
+D:\Code\Nhom9QLBVMB\Service\obj\Debug\net8.0-windows7.0\Service.StaffForm.resources
+D:\Code\Nhom9QLBVMB\Service\obj\Debug\net8.0-windows7.0\Service.StaffInfoForm.resources
+D:\Code\Nhom9QLBVMB\Service\obj\Debug\net8.0-windows7.0\Service.ThayDoiQuyDinhForm.resources
+D:\Code\Nhom9QLBVMB\Service\obj\Debug\net8.0-windows7.0\Service.TraCuuChuyenBay.resources
+D:\Code\Nhom9QLBVMB\Service\obj\Debug\net8.0-windows7.0\Service.TraCuuVeMayBayForm.resources
+D:\Code\Nhom9QLBVMB\Service\obj\Debug\net8.0-windows7.0\Service.UserForm.resources
+D:\Code\Nhom9QLBVMB\Service\obj\Debug\net8.0-windows7.0\Service.UserInfoForm.resources
+D:\Code\Nhom9QLBVMB\Service\obj\Debug\net8.0-windows7.0\Service.XuLyDatVeForm.resources
+D:\Code\Nhom9QLBVMB\Service\obj\Debug\net8.0-windows7.0\Service.csproj.GenerateResource.cache
+D:\Code\Nhom9QLBVMB\Service\obj\Debug\net8.0-windows7.0\Service.GeneratedMSBuildEditorConfig.editorconfig
+D:\Code\Nhom9QLBVMB\Service\obj\Debug\net8.0-windows7.0\Service.AssemblyInfoInputs.cache
+D:\Code\Nhom9QLBVMB\Service\obj\Debug\net8.0-windows7.0\Service.AssemblyInfo.cs
+D:\Code\Nhom9QLBVMB\Service\obj\Debug\net8.0-windows7.0\Service.csproj.CoreCompileInputs.cache
+D:\Code\Nhom9QLBVMB\Service\obj\Debug\net8.0-windows7.0\Service.csproj.Up2Date
+D:\Code\Nhom9QLBVMB\Service\obj\Debug\net8.0-windows7.0\Service.dll
+D:\Code\Nhom9QLBVMB\Service\obj\Debug\net8.0-windows7.0\refint\Service.dll
+D:\Code\Nhom9QLBVMB\Service\obj\Debug\net8.0-windows7.0\Service.pdb
+D:\Code\Nhom9QLBVMB\Service\obj\Debug\net8.0-windows7.0\Service.genruntimeconfig.cache
+D:\Code\Nhom9QLBVMB\Service\obj\Debug\net8.0-windows7.0\ref\Service.dll

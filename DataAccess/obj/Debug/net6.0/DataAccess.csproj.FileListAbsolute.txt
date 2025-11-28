@@ -1,0 +1,48 @@
+D:\Download from C\SE104-QLVMB-5-master\SE104-QLVMB-5-master\DataAccess\bin\Debug\net6.0\DataAccess.deps.json
+D:\Download from C\SE104-QLVMB-5-master\SE104-QLVMB-5-master\DataAccess\bin\Debug\net6.0\DataAccess.dll
+D:\Download from C\SE104-QLVMB-5-master\SE104-QLVMB-5-master\DataAccess\bin\Debug\net6.0\DataAccess.pdb
+D:\Download from C\SE104-QLVMB-5-master\SE104-QLVMB-5-master\DataAccess\obj\Debug\net6.0\DataAccess.csproj.AssemblyReference.cache
+D:\Download from C\SE104-QLVMB-5-master\SE104-QLVMB-5-master\DataAccess\obj\Debug\net6.0\DataAccess.GeneratedMSBuildEditorConfig.editorconfig
+D:\Download from C\SE104-QLVMB-5-master\SE104-QLVMB-5-master\DataAccess\obj\Debug\net6.0\DataAccess.AssemblyInfoInputs.cache
+D:\Download from C\SE104-QLVMB-5-master\SE104-QLVMB-5-master\DataAccess\obj\Debug\net6.0\DataAccess.AssemblyInfo.cs
+D:\Download from C\SE104-QLVMB-5-master\SE104-QLVMB-5-master\DataAccess\obj\Debug\net6.0\DataAccess.csproj.CoreCompileInputs.cache
+D:\Download from C\SE104-QLVMB-5-master\SE104-QLVMB-5-master\DataAccess\obj\Debug\net6.0\DataAccess.dll
+D:\Download from C\SE104-QLVMB-5-master\SE104-QLVMB-5-master\DataAccess\obj\Debug\net6.0\refint\DataAccess.dll
+D:\Download from C\SE104-QLVMB-5-master\SE104-QLVMB-5-master\DataAccess\obj\Debug\net6.0\DataAccess.pdb
+D:\Download from C\SE104-QLVMB-5-master\SE104-QLVMB-5-master\DataAccess\obj\Debug\net6.0\ref\DataAccess.dll
+D:\HK V\CNPM\SE104-QLVMB-5-master\DataAccess\bin\Debug\net6.0\DataAccess.deps.json
+D:\HK V\CNPM\SE104-QLVMB-5-master\DataAccess\bin\Debug\net6.0\DataAccess.dll
+D:\HK V\CNPM\SE104-QLVMB-5-master\DataAccess\bin\Debug\net6.0\DataAccess.pdb
+D:\HK V\CNPM\SE104-QLVMB-5-master\DataAccess\obj\Debug\net6.0\DataAccess.csproj.AssemblyReference.cache
+D:\HK V\CNPM\SE104-QLVMB-5-master\DataAccess\obj\Debug\net6.0\DataAccess.GeneratedMSBuildEditorConfig.editorconfig
+D:\HK V\CNPM\SE104-QLVMB-5-master\DataAccess\obj\Debug\net6.0\DataAccess.AssemblyInfoInputs.cache
+D:\HK V\CNPM\SE104-QLVMB-5-master\DataAccess\obj\Debug\net6.0\DataAccess.AssemblyInfo.cs
+D:\HK V\CNPM\SE104-QLVMB-5-master\DataAccess\obj\Debug\net6.0\DataAccess.csproj.CoreCompileInputs.cache
+D:\HK V\CNPM\SE104-QLVMB-5-master\DataAccess\obj\Debug\net6.0\DataAccess.dll
+D:\HK V\CNPM\SE104-QLVMB-5-master\DataAccess\obj\Debug\net6.0\refint\DataAccess.dll
+D:\HK V\CNPM\SE104-QLVMB-5-master\DataAccess\obj\Debug\net6.0\DataAccess.pdb
+D:\HK V\CNPM\SE104-QLVMB-5-master\DataAccess\obj\Debug\net6.0\ref\DataAccess.dll
+D:\Code\QLBVMB\DataAccess\bin\Debug\net6.0\DataAccess.deps.json
+D:\Code\QLBVMB\DataAccess\bin\Debug\net6.0\DataAccess.dll
+D:\Code\QLBVMB\DataAccess\bin\Debug\net6.0\DataAccess.pdb
+D:\Code\QLBVMB\DataAccess\obj\Debug\net6.0\DataAccess.csproj.AssemblyReference.cache
+D:\Code\QLBVMB\DataAccess\obj\Debug\net6.0\DataAccess.GeneratedMSBuildEditorConfig.editorconfig
+D:\Code\QLBVMB\DataAccess\obj\Debug\net6.0\DataAccess.AssemblyInfoInputs.cache
+D:\Code\QLBVMB\DataAccess\obj\Debug\net6.0\DataAccess.AssemblyInfo.cs
+D:\Code\QLBVMB\DataAccess\obj\Debug\net6.0\DataAccess.csproj.CoreCompileInputs.cache
+D:\Code\QLBVMB\DataAccess\obj\Debug\net6.0\DataAccess.dll
+D:\Code\QLBVMB\DataAccess\obj\Debug\net6.0\refint\DataAccess.dll
+D:\Code\QLBVMB\DataAccess\obj\Debug\net6.0\DataAccess.pdb
+D:\Code\QLBVMB\DataAccess\obj\Debug\net6.0\ref\DataAccess.dll
+D:\Code\Nhom9QLBVMB\DataAccess\bin\Debug\net6.0\DataAccess.deps.json
+D:\Code\Nhom9QLBVMB\DataAccess\bin\Debug\net6.0\DataAccess.dll
+D:\Code\Nhom9QLBVMB\DataAccess\bin\Debug\net6.0\DataAccess.pdb
+D:\Code\Nhom9QLBVMB\DataAccess\obj\Debug\net6.0\DataAccess.csproj.AssemblyReference.cache
+D:\Code\Nhom9QLBVMB\DataAccess\obj\Debug\net6.0\DataAccess.GeneratedMSBuildEditorConfig.editorconfig
+D:\Code\Nhom9QLBVMB\DataAccess\obj\Debug\net6.0\DataAccess.AssemblyInfoInputs.cache
+D:\Code\Nhom9QLBVMB\DataAccess\obj\Debug\net6.0\DataAccess.AssemblyInfo.cs
+D:\Code\Nhom9QLBVMB\DataAccess\obj\Debug\net6.0\DataAccess.csproj.CoreCompileInputs.cache
+D:\Code\Nhom9QLBVMB\DataAccess\obj\Debug\net6.0\DataAccess.dll
+D:\Code\Nhom9QLBVMB\DataAccess\obj\Debug\net6.0\refint\DataAccess.dll
+D:\Code\Nhom9QLBVMB\DataAccess\obj\Debug\net6.0\DataAccess.pdb
+D:\Code\Nhom9QLBVMB\DataAccess\obj\Debug\net6.0\ref\DataAccess.dll
